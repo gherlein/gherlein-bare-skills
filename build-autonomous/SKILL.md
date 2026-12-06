@@ -95,8 +95,9 @@ to a manual security-rules pass. For the full adversarial scan, install it:
    and switch to `build/<topic>` (a short kebab-case slug). All later commits land
    here; it is what gets merged or turned into a PR in Phase E.
 3. **Load execution context.** Read `~/.claude/INDEX.md`; identify the project's
-   languages, frameworks, and domains; read every relevant `~/.claude/security-rules/`
-   file for that stack -- at minimum `~/.claude/security-rules/_core/owasp-2025.md`.
+   languages, frameworks, and domains; load the `security-rules` skill and read
+   its `references/` files for that stack -- at minimum
+   `references/owasp-top-10.md`, plus `go.md`, `rust.md` or `web-api.md` as they apply.
    These stay in context so planning and review can apply them.
 
 ## Phase B: Think and Plan (superpowers-native, interactive)
