@@ -1,3 +1,5 @@
+> **Archived.** These skills now live in [gherlein/skills](https://github.com/gherlein/skills), one folder per topic. This snapshot is out of date.
+
 # gherlein-bare-skills
 
 A snapshot of the AI-agent skills I keep in one folder and use every day with coding agents such as Claude Code.
